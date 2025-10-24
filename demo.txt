@@ -3,4 +3,4 @@ creating this on 24th october 2025
 working on git revision
 adding new line to the demo file
 adding this line from feature branch
-This line was changed in featureB branch
+This line was changed in featureB branch and featureA branch
